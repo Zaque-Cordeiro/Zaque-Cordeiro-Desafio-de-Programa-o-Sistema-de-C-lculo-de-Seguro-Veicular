@@ -70,14 +70,14 @@ do{
     }else{
     //Lógica para Passeio
         if(tipoVeiculo == 1){
-            if(tipoSeguro ==1) custoCobertura = valorBase - (valorBase * 0.02);
+            if(tipoSeguro ==1) custoCobertura = -(valorBase * 0.02);
             else if(tipoSeguro ==2) custoCobertura = (valorBase * 0.02);
             else custoCobertura = 10.00;
         }//Lógica para Motos
     else{
     //Lógica Moto <1000cc
             if(tipoVeiculo == 4){
-                if (tipoSeguro == 1) custoCobertura = valorBase - (valorBase * 0.05);
+                if (tipoSeguro == 1) custoCobertura = -(valorBase * 0.05);
                 else if (tipoSeguro == 2) custoCobertura = (valorBase * 0.15);
                 else custoCobertura = (valorBase * 0.80);
             }
