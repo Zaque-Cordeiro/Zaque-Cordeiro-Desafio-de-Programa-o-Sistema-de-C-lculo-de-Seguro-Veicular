@@ -90,7 +90,7 @@ do{
             }
         }
     }
-    valorTotal = adicionalCat + custoCobertura + adicionalIdade;
+    valorTotal = valorBase + adicionalCat + adicionalIdade + custoCobertura;
 
     printf("| Relatorio do contendo:\n| Valor Base: %.2f\n| Valor do Adicional de Categoria: %.2f\n| Valor do Adicional de Idade: %.2f\n| Valor da Cobertura do Plano: %.2f\n| Valor Total Final da Apolice: %.2f", valorBase, adicionalCat, adicionalIdade, custoCobertura, valorTotal);
     printf("\n'-------------------------------------------------------------------------------------------'\n");
